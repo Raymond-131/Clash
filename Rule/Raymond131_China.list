@@ -28,3 +28,7 @@ DOMAIN-KEYWORD,chatshare,DIRECT
 DOMAIN-SUFFIX,darmoshark.cc,DIRECT
 DOMAIN-SUFFIX,carotmas.com,DIRECT
 
+# 自建机场
+IP-CIDR,182.255.88.29/32,no-resolve
+
+
